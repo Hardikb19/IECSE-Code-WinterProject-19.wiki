@@ -2,7 +2,7 @@ Let us first talk about how one should approach a problem in Competitive Coding.
  
 **1. Understanding the problem:**  Try and figure out the basic logic behind the problem. If you don't understand how it's working, then the best way around it is to write up some random test cases and figure out the logic. This process helps you later to test your code more thoroughly.
 
-** 2. The Algorithm:**  Come up with an algorithm. Don't start coding yet. Find cases where your code might be failing. Take care of these cases. This is an iterative process. **Always look for cases you might be missing.** More formally, prove the correctness of the algorithm. Run the algorithm over the test cases that you found in Step 1. This process is generally called a **dry run**.
+**2. The Algorithm:**  Come up with an algorithm. Don't start coding yet. Find cases where your code might be failing. Take care of these cases. This is an iterative process. **Always look for cases you might be missing.** More formally, prove the correctness of the algorithm. Run the algorithm over the test cases that you found in Step 1. This process is generally called a **dry run**.
 
 **3. Validate Constraints:** Once you have an airtight logic, find the runtime of your algorithm. See if it's enough to pass the time limit considering the **worst case, not the best case**. If it isn't, find ways to optimize the code. Most of the times, it's a data structure that helps you out. Most people overlook this step and almost always results in a Time Limit Exceeded. That is not a good use of your time.
 
