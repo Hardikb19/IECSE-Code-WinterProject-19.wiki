@@ -1,7 +1,3 @@
-# Code Winter Project 2019
-
-## Task 0
-
 #### Topics to cover:
 
 
