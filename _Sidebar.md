@@ -8,5 +8,5 @@
 
 ## Task 1
 - [STL in CPP and Java](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Standard-Template-Library---STL)
-- [Recursions](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Recursion)
+- [Recursion](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Recursion)
 - [Time Complexities](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Time-Complexities)
