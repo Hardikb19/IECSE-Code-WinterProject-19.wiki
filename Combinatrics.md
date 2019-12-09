@@ -31,7 +31,7 @@ For any pair of positive integers *n* and *k*, the number of *k*-tuples of posit
 
 Let us say that we need to distribute 7 cookies to 4 kids such that they all have at least 1. We can represent it as stars and bars.
 
-							***|*|*|**
+					* * * | * | * | * *
 
 Here the 4 kids get 3, 1, 1 and 2 cookies respectively. we can say that we can place *(k-1)* bars between *(n-1)* spaces between the stars. Thus, the answer is <sup>6</sup>*C*<sub>3</sub>.
 
@@ -43,7 +43,7 @@ For any pair of positive integers *n* and *k*, the number of *k*-tuples of non-n
 
 Let us say that we need to distribute 7 cookies among 4 kids where each kid may get none or more cookies. We can represent this situation using stars and bars as well.
 
-							***||**|**
+					* * * | | * * | * *
 
 Here the 4 kids get 3, 0, 2 and 2 cookies respectively. So there are 10 symbols out of which 3 have to be bars. Thus, the answer is <sup>10</sup>*C*<sub>3</sub>.
 
