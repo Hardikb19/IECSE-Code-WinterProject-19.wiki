@@ -15,6 +15,7 @@
 ## Task 2
 - [Basic Mathematics](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki)<br>
 <nbsp> - [Euclid's GCD and LCM](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/GCD-and-LCM)<br>
+<nbsp> - [Combinatrics](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Combinatrics)<br>
 - [Bit Manipulation](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Bit-Manipulation)
 - [Primality](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Primality)<br>
 <nbsp> - [Sieve of Eratosthenes](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Sieve-of-Eratosthenes)<br>
