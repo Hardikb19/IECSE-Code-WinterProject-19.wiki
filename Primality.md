@@ -1,5 +1,3 @@
-# Primality
-
 This is one of the most important concepts that you'll encounter in the world of competitive programming. 
 
 > A number is said to be prime if it's divisible only by 1 and itself. 
