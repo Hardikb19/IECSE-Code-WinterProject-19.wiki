@@ -52,7 +52,3 @@ This can be generalised as <sup>*(n+k-1)*</sup>*C*<sub>*(k-1)*</sub>.
 #### Properties of Combinations
 
 ![Combinations Properties](https://www.studypage.in/images/maths/algebra/combination-properties.jpg)
-
-> **Visit the link given below to learn combinatorics properly before attempting the task**
-
-Link : [Basics of Combinatrics -  HackerEarth](https://www.hackerearth.com/practice/math/combinatorics/basics-of-combinatorics/tutorial)
