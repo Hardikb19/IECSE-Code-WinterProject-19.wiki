@@ -234,7 +234,7 @@ n = 2<br>
 1 << n = (0100)<sub>2</sub><br>
 x | (1 << n) = (1010)<sub>2</sub> | (0100)<sub>2</sub> = (1110)<sub>2</sub><br>
 
-## Applications of bit [operations](https://i.giphy.com/media/NgZvvu1dq9HCE/giphy.webp)
+## Applications of bit operations
 
 1) They are widely used in areas of graphics, especially **XOR(Exclusive OR)** operations.
 2) They are widely used in the embedded systems, in situations, where we need to set/clear/toggle just one single bit of a specific register without modifying the other contents. We can do OR/AND/XOR operations with the appropriate mask for the bit position.
