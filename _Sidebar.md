@@ -19,3 +19,5 @@
 - [Bit Manipulation](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Bit-Manipulation)
 - [Primality](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Primality)<br>
 <nbsp> - [Sieve of Eratosthenes](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Sieve-of-Eratosthenes)<br>
+
+### [Task 3](https://github.com/Hardikb19/IECSE-Code-WinterProject-19/wiki/Task-3)
