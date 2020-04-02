@@ -149,7 +149,7 @@ Using Left shift operator, we can write 2<sup>i</sup> as 1 << i . Therefore:
 ```cpp
  bool check (int N)
     {
-        if( N & (1 << i) )
+        if( N & (1 << (i - 1) )
             return true;
         else
             return false;
